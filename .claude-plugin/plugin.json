@@ -1,0 +1,22 @@
+{
+  "name": "finance-agent-army",
+  "version": "1.0.0",
+  "description": "Six Claude Code agents that run a CFO office: financial controller (close, reconciliations, journal review), FP&A (driver-based forecast, variance), treasury (13-week cash, working capital, covenants), cost and profitability, investment and M&A analyst, and CFO review with a board pack, orchestrated by /finance with human gates.",
+  "author": {
+    "name": "Tushar Prasad",
+    "url": "https://github.com/tusshaarpd"
+  },
+  "homepage": "https://github.com/tusshaarpd/finance-agent-army",
+  "repository": "https://github.com/tusshaarpd/finance-agent-army",
+  "license": "MIT",
+  "keywords": [
+    "finance",
+    "cfo",
+    "fpa",
+    "treasury",
+    "agents",
+    "claude-code",
+    "working-capital",
+    "board-pack"
+  ]
+}

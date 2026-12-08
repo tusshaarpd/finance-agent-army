@@ -1,0 +1,322 @@
+{
+  "meta": {
+    "footer": "Northstar Industrial (fictional example)",
+    "confidentiality": "Illustrative example with made-up data. Not a real company."
+  },
+  "slides": [
+    {
+      "type": "title",
+      "title": "Q3 CFO review: EBITDA is 30 Cr behind budget, and cash needs action before week 10",
+      "subtitle": "Board pack - performance, cash, cost and decisions",
+      "date": "Quarterly board meeting"
+    },
+    {
+      "type": "exec_summary",
+      "tracker": "Executive summary",
+      "sticker": "Illustrative",
+      "title": "We can close the cash gap and recover most of the EBITDA miss, but three decisions are needed today",
+      "governing_thought": "The miss is driven by volume and input costs, not by price; cash, not profit, is the near-term risk",
+      "points": [
+        {
+          "headline": "EBITDA 114 Cr vs 144 Cr budget (9.5% margin)",
+          "support": [
+            "Volume -18 Cr and input costs -22 Cr explain the gap",
+            "Price (+12 Cr) and FX (+4 Cr) partly offset"
+          ]
+        },
+        {
+          "headline": "Cash falls below the 40 Cr buffer in week 10",
+          "support": [
+            "Collections are slower: DSO is 72 days vs 55 target",
+            "No covenant breach in the base case; 0.3x headroom in the downside"
+          ]
+        },
+        {
+          "headline": "~100 Cr cash can be released from working capital",
+          "support": [
+            "Collections 56 Cr, inventory 28 Cr, payment terms 17 Cr",
+            "MSME suppliers excluded from any term extension"
+          ]
+        },
+        {
+          "headline": "42 Cr cost programme recovers most of the margin gap",
+          "support": [
+            "Procurement and logistics are 64% of the value",
+            "Run-rate in 9 months"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "kpi",
+      "tracker": "Performance",
+      "sticker": "Illustrative",
+      "title": "Revenue is on plan, but margin and working capital have both slipped",
+      "source": "Illustrative example data; management accounts",
+      "items": [
+        {
+          "value": "1,200 Cr",
+          "label": "Revenue (annualised)",
+          "delta": "-1% vs budget",
+          "good": true
+        },
+        {
+          "value": "9.5%",
+          "label": "EBITDA margin",
+          "delta": "-2.5 pts vs budget",
+          "good": false
+        },
+        {
+          "value": "98 days",
+          "label": "Cash conversion cycle",
+          "delta": "+21 days YoY",
+          "good": false
+        },
+        {
+          "value": "85 Cr",
+          "label": "Cash today",
+          "delta": "Low point 38 Cr in week 10",
+          "good": false
+        }
+      ],
+      "bullets": [
+        "Revenue is within 1% of budget, helped by **+12 Cr** of price increases",
+        "Receivables over 90 days grew **2.3x** in two quarters, concentrated in 20 customers",
+        "Books are reliable: the controller found 3 Cr of corrections, all posted before this pack"
+      ]
+    },
+    {
+      "type": "waterfall",
+      "tracker": "Performance | EBITDA",
+      "sticker": "Illustrative",
+      "title": "Volume and input costs explain the whole EBITDA miss; pricing held up",
+      "unit": "EBITDA, INR Cr, annualised",
+      "source": "Illustrative example data; FP&A price-volume-mix analysis",
+      "items": [
+        {
+          "label": "Budget",
+          "value": 144,
+          "total": true
+        },
+        {
+          "label": "Volume",
+          "value": -18
+        },
+        {
+          "label": "Price",
+          "value": 12
+        },
+        {
+          "label": "Mix",
+          "value": -6
+        },
+        {
+          "label": "Input costs",
+          "value": -22
+        },
+        {
+          "label": "FX",
+          "value": 4
+        },
+        {
+          "label": "Actual",
+          "value": 114,
+          "total": true
+        }
+      ],
+      "takeaways": [
+        "Input costs: steel and freight, partly passed through from Q4",
+        "Volume: two export customers delayed orders, not lost",
+        "Mix: more low-margin spares"
+      ]
+    },
+    {
+      "type": "chart",
+      "tracker": "Cash",
+      "sticker": "Illustrative",
+      "title": "Cash falls below the 40 Cr minimum buffer in week 10 unless collections improve",
+      "chart": "line",
+      "unit": "Closing cash, INR Cr, 13-week direct forecast",
+      "categories": [
+        "W1",
+        "W2",
+        "W3",
+        "W4",
+        "W5",
+        "W6",
+        "W7",
+        "W8",
+        "W9",
+        "W10",
+        "W11",
+        "W12",
+        "W13"
+      ],
+      "series": [
+        {
+          "name": "Closing cash",
+          "values": [
+            85,
+            78,
+            70,
+            66,
+            58,
+            52,
+            47,
+            44,
+            41,
+            38,
+            42,
+            48,
+            55
+          ]
+        },
+        {
+          "name": "Minimum buffer",
+          "values": [
+            40,
+            40,
+            40,
+            40,
+            40,
+            40,
+            40,
+            40,
+            40,
+            40,
+            40,
+            40,
+            40
+          ],
+          "color": "C0392B",
+          "labels": false
+        }
+      ],
+      "source": "Illustrative example data; treasury 13-week cash flow forecast",
+      "takeaways": [
+        "Lowest point **38 Cr** in week 10",
+        "Undrawn facility of 60 Cr covers the gap",
+        "Collections drive on top 20 customers lifts W10 to ~55 Cr"
+      ]
+    },
+    {
+      "type": "table",
+      "tracker": "Cash | Working capital",
+      "sticker": "Illustrative",
+      "title": "Moving to target collection, inventory and payment days releases about 100 Cr of cash",
+      "unit": "Days; cash release in INR Cr",
+      "headers": [
+        "Metric",
+        "Today",
+        "Target",
+        "Change",
+        "Cash release"
+      ],
+      "rows": [
+        [
+          "DSO (receivables)",
+          "72",
+          "55",
+          "-17",
+          "56"
+        ],
+        [
+          "DIO (inventory)",
+          "68",
+          "55",
+          "-13",
+          "28"
+        ],
+        [
+          "DPO (payables)",
+          "42",
+          "50",
+          "+8",
+          "17"
+        ],
+        [
+          "**Cash conversion cycle**",
+          "**98**",
+          "**60**",
+          "**-38**",
+          "**101**"
+        ]
+      ],
+      "highlight_rows": [
+        3
+      ],
+      "source": "Illustrative example data; release = change in days x daily revenue (DSO) or daily COGS (DIO, DPO); revenue 1,200 Cr, COGS 780 Cr",
+      "takeaways": [
+        "Collections is the biggest and fastest lever",
+        "Payables: large suppliers only; MSME payments stay within 45 days"
+      ]
+    },
+    {
+      "type": "chart",
+      "tracker": "Cost",
+      "sticker": "Illustrative",
+      "title": "A 42 Cr cost programme recovers most of the margin gap, led by procurement and logistics",
+      "chart": "bar",
+      "unit": "Run-rate savings, INR Cr, base case",
+      "categories": [
+        "Procurement",
+        "Logistics",
+        "SKU rationalisation",
+        "Energy",
+        "Indirect spend"
+      ],
+      "series": [
+        {
+          "name": "Savings",
+          "values": [
+            18,
+            9,
+            6,
+            5,
+            4
+          ]
+        }
+      ],
+      "highlight": [
+        0,
+        1
+      ],
+      "source": "Illustrative example data; cost and profitability analysis",
+      "takeaways": [
+        "Procurement: re-tender steel and packaging",
+        "Logistics: route consolidation, full-truck loads",
+        "Range 30-52 Cr (low-high)"
+      ]
+    },
+    {
+      "type": "bullets",
+      "tracker": "Decisions",
+      "title": "We ask the board for three decisions today",
+      "bullets": [
+        {
+          "text": "**Approve** a 90-day collections drive and credit-limit review for the top 20 customers",
+          "sub": [
+            "Owner: CFO. Impact: +17 Cr cash by week 10"
+          ]
+        },
+        {
+          "text": "**Approve** drawing up to 20 Cr of the existing facility as a contingency",
+          "sub": [
+            "Cost about 0.2 Cr; keeps cash above the buffer in the downside"
+          ]
+        },
+        {
+          "text": "**Mandate** the 42 Cr cost programme with monthly tracking to the board",
+          "sub": [
+            "Owner: COO and CFO. Run-rate in 9 months"
+          ]
+        }
+      ],
+      "takeaway_heading": "Key risks",
+      "takeaways": [
+        "Customers resist faster payment: offer e-invoicing and early-payment discount",
+        "Input costs rise again: indexation clauses in new contracts"
+      ]
+    }
+  ]
+}

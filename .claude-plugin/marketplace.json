@@ -1,0 +1,14 @@
+{
+  "name": "finance-agent-army",
+  "owner": {
+    "name": "Tushar Prasad",
+    "url": "https://github.com/tusshaarpd"
+  },
+  "plugins": [
+    {
+      "name": "finance-agent-army",
+      "source": "./",
+      "description": "Controller, FP&A, treasury, cost, investment and CFO-review agents plus the /finance orchestrator."
+    }
+  ]
+}
